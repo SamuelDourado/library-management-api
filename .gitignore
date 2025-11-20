@@ -1,0 +1,65 @@
+### Java / Maven ###
+target/
+pom.xml.tag
+pom.xml.releaseBackup
+pom.xml.versionsBackup
+pom.xml.next
+release.properties
+dependency-reduced-pom.xml
+buildNumber.properties
+.mvn/timing.properties
+.mvn/wrapper/maven-wrapper.jar
+
+# Logs
+logs/
+*.log
+*.log.*
+
+# Spring Boot
+spring.log
+
+### OS-specific ###
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+
+# Linux
+*~
+
+### IntelliJ IDEA ###
+.idea/
+*.iml
+*.iws
+out/
+
+### Eclipse ###
+.project
+.classpath
+.settings/
+.bin/
+.apt_generated/
+.factorypath
+
+### VS Code ###
+.vscode/
+
+### H2 / DB files (if ever used in file mode) ###
+*.mv.db
+*.h2.db
+
+### Local uploads (simulated S3) ###
+uploads/
+
+### Other ###
+*.swp
+*.swo
+*.bak
+*.tmp
+*.orig
